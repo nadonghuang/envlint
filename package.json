@@ -1,0 +1,33 @@
+{
+  "name": "envlint",
+  "version": "1.0.0",
+  "description": "🔍 Lint your .env files for security issues, duplicates, and best practices — zero dependencies",
+  "main": "src/index.js",
+  "bin": {
+    "envlint": "./bin/envlint.js"
+  },
+  "scripts": {
+    "test": "node bin/envlint.js examples/.env.example --compare examples/.env",
+    "start": "node bin/envlint.js"
+  },
+  "keywords": [
+    "env",
+    "lint",
+    "dotenv",
+    "security",
+    "audit",
+    "cli",
+    "developer-tools",
+    "zero-dependencies"
+  ],
+  "author": "nadonghuang",
+  "license": "MIT",
+  "engines": {
+    "node": ">=12.0.0"
+  },
+  "files": [
+    "bin/",
+    "src/",
+    "examples/"
+  ]
+}
